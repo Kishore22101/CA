@@ -1,0 +1,103 @@
+.root {
+    font-family: "Segoe UI";
+    -fx-font-family: "Segoe UI";
+}
+
+.login-root {
+    background-color: linear-gradient(to bottom right, #f4efe6, #dfe9f3);
+    -fx-background-color: linear-gradient(to bottom right, #f4efe6, #dfe9f3);
+}
+
+.login-card {
+    background-color: rgba(255, 255, 255, 0.92);
+    padding: 28;
+    border-radius: 18;
+    border-color: #d0d8e2;
+    border-width: 1;
+    -fx-background-color: rgba(255, 255, 255, 0.92);
+    -fx-padding: 28;
+    -fx-background-radius: 18;
+    -fx-border-radius: 18;
+    -fx-border-color: #d0d8e2;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 18, 0.2, 0, 8);
+}
+
+.login-title {
+    font-size: 28px;
+    font-weight: 700;
+    -fx-font-size: 28px;
+    -fx-font-weight: 700;
+}
+
+.button {
+    background-color: #0b5ed7;
+    padding: 10 16;
+    -fx-background-color: #0b5ed7;
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+    -fx-padding: 10 16;
+}
+
+.secondary-button {
+    background-color: #6c757d;
+    -fx-background-color: #6c757d;
+}
+
+.chat-root {
+    background-color: #f7f7f5;
+    -fx-background-color: #f7f7f5;
+}
+
+.sidebar {
+    background-color: white;
+    padding: 16;
+    border-radius: 16;
+    border-color: #d8dde3;
+    -fx-background-color: white;
+    -fx-padding: 16;
+    -fx-spacing: 10;
+    -fx-pref-width: 290;
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: #d8dde3;
+}
+
+.chat-panel {
+    background-color: white;
+    padding: 16;
+    border-radius: 16;
+    border-color: #d8dde3;
+    -fx-background-color: white;
+    -fx-padding: 16;
+    -fx-spacing: 12;
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: #d8dde3;
+}
+
+.chat-title {
+    font-size: 22px;
+    font-weight: 700;
+    -fx-font-size: 22px;
+    -fx-font-weight: 700;
+}
+
+.list-view {
+    border-radius: 10;
+    border-color: #d8dde3;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #d8dde3;
+}
+
+.text-field,
+.password-field {
+    border-radius: 10;
+    border-color: #cbd3dc;
+    padding: 10 12;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #cbd3dc;
+    -fx-padding: 10 12;
+}
